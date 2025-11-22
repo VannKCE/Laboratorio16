@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Laboratorio DOM, Eventos y JSON</h1>
+
+    <h2>Cambiar texto con botón</h2>
+    <p id="texto-dinamico">Texto original</p>
+    <button id="btn-cambiar-texto">Cambiar texto</button>
+
+    <h2>Modo oscuro</h2>
+    <button id="btn-oscuro">Activar/Desactivar modo oscuro</button>
+
+    <h2>Contador Interactivo</h2>
+    <div class="contador-box">
+        <button id="btn-mas">+</button>
+        <button id="btn-menos">-</button>
+        <span id="valor-contador">0</span>
+    </div>
+
+    <p id="mensaje-error" class="mensaje"></p>
+
+    <h2>Agregar y eliminar elementos de una lista</h2>
+    <input type="text" id="input-item" placeholder="Escribe algo">
+    <button id="btn-agregar">Agregar</button>
+    <button id="btn-borrar">Borrar último</button>
+    <ul id="lista"></ul>
+
+    <h2>Validación de Formulario</h2>
+    <form id="formulario">
+        <label>Nombre:</label><br>
+        <input type="text" id="nombre">
+        <div id="error-nombre"></div><br>
+        <label>Correo:</label><br>
+        <input type="text" id="correo">
+        <div id="error-correo"></div><br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <h2>Galería de imagenes</h2>
+    <div id="imagen-principal">
+        <img id="img-grande" src="img1.JPEG" alt="Imagen principal" width="300px">
+    </div>
+    <div id="miniaturas">
+        <img class="minimg" src="img1.JPEG" alt="Mini 1" width="100px">
+        <img class="minimg" src="img2.JPEG" alt="Mini 2" width="100px">
+        <img class="minimg" src="img3.JPEG" alt="Mini 3" width="100px">
+    </div>
+
+    <h2>Generador de Tablas</h2>
+    <button id="btn-tabla">Generar tabla</button>
+    <div id="tabla-container"></div>
+
+    <h2>Lista con eliminación usando delegación</h2>
+    <ul id="lista-delegada">
+        <li>Elemento A</li>
+        <li>Elemento B</li>
+        <li>Elemento C</li>
+        <li>Elemento D</li>
+        <li>Elemento E</li>
+    </ul>
+
+    <h2>Animación de cuadrado</h2>
+    <div id="cuadrado"></div>
+    <button id="btn-mover">Mover</button>
+    <button id="btn-reiniciar">Reiniciar</button>
+
+    <h2>CRUD Usuarios</h2>
+    <form id="form-usuarios">
+        <label>Nombre:</label>
+        <input type="text" id="nombre-usuario" required>
+        <label>Edad:</label>
+        <input type="number" id="edad-usuario" required>
+        <button type="submit">Agregar</button>
+    </form>
+    <table id="tabla-usuarios" border="1" cellpadding="6">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>Mostrar valor desde JSON</h2>
+    <p id="p-json"></p>
+
+    <h2>Lista de productos</h2>
+    <ul id="lista-productos"></ul>
+
+    <h2>Guardar y mostrar usuario en localStorage</h2>
+    <div id="usuario-localstorage"></div>
+
+    <h2>Tabla de libros desde JSON</h2>
+    <table id="tabla-libros" border="1" cellpadding="6">
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Autor</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>Guardar usuario en JSON</h2>
+    <label>Nombre:</label>
+    <input type="text" id="nombre-usuario-json">
+    <button id="btn-guardar-json">Guardar</button>
+
+    <h2>Lista de Tareas</h2>
+    <ul id="lista-tareas"></ul>
+
+    <h2>Simulador de Perfil</h2>
+    <form id="form-perfil">
+        <label>Nombre:</label>
+        <input type="text" id="nombre-perfil" required><br><br>
+
+        <label>Edad:</label>
+        <input type="number" id="edad-perfil" required><br><br>
+
+        <label>País:</label>
+        <input type="text" id="pais-perfil" required><br><br>
+
+        <button type="submit">Guardar Perfil</button>
+    </form>
+    <div id="perfil-guardado"></div>
+
+</body>
+</html>

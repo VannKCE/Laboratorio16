@@ -1,0 +1,32 @@
+.oscuro {
+    background: #222;
+    color: white;
+}
+
+.contador-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.mensaje {
+    color: red;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+#cuadrado {
+    width: 100px;
+    height: 100px;
+    background-color: tomato;
+    position: relative;
+    transition: left 1s ease;
+}
+
+.mover {
+    left: 300px; 
+}
